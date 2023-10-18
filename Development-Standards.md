@@ -40,5 +40,18 @@ silver_[id]
 ```
 ID is the number found in the url when the trello card is open
 
+### Merging Code
+* Code changes should be pushed to a branch, and then a pull request made to main.
+* PRs name should match the branch name
+* PR should link to the trello card
+
+### Code Reviews
+When a large scale change is made, it should be reviewed at more depth then just an approval. The following should occur:
+* The developer and another team member should get in call
+* All the changes should be looked through by both members
+* Changes should be explained by the developer
+* If issues are found, they should be fixed before merging in and completing
+* If no issues found, approve PR and merge.
+
 ### Eslint
 When eslint is installed, put it here
