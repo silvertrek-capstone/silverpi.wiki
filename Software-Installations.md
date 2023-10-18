@@ -1,4 +1,5 @@
 ## Software Setups
+
 Below are instructions for installing the software used for both editing and using the software in this project
 ---
 
