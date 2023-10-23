@@ -7,13 +7,11 @@ PostgreSQL is a open source relational database basically another thing similar 
 
 INSTALLATION FOR DOCKER:
 install the docker desktop - https://www.docker.com/products/docker-desktop/
-after installation of docker "wsl" - needs to be updated and docker will tell you this after the pc restarts. Exit out of the window and run the following in the git bash terminal in vscode
+simply follow the installation instructions there isnt much just continue/accept and then ignore the window about wsl after restart Exit out of the window and run the following in the git bash terminal in vscode to update wsl
 
 ```
 wsl --update
 ```
-
-simply follow the installation instructions there isnt much just continue/accept and then ignore the window about wsl after restart.  
 
 PASTE THE FOLLOWING in a file called docker-compose.yml i recommend putting it in the parent directory of where you are storing the git stuff 
 
