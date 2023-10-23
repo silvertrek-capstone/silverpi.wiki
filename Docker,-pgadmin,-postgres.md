@@ -65,7 +65,9 @@ A windows will pop up asking for access. Please accept and after it the command 
 
 To access pgAdmin got to http://localhost:8888
 LOG IN with password and email you set up in docker-compose.yml file 
+
 PGADMIN_DEFAULT_EMAIL: admin@email.com
+
 PGADMIN_DEFAULT_PASSWORD: adminpassword
 
 Once logged in
