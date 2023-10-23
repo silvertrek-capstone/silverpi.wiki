@@ -61,7 +61,7 @@ Go to the directory where you made the docker-compose.yml
 docker-compose up -d
 ```
 
-It will ask for access simply accept and after its done what you need to do is connect pgAdmin with postgres 
+A windows will pop up asking for access. Please accept and after it the command is finished running what you need to do is connect pgAdmin with postgres 
 
 To access pgAdmin got to http://localhost:8888
 LOG IN with password and email you set up in docker-compose.yml file 
