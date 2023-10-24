@@ -98,8 +98,10 @@ docker-compose up -d
 ```
 
 INTERACTING WITH PGADMIN and the postgres
-After logging in on the left side is the different databases and to create and select the option to create 
-a database. Afterwards there select the database and you can then use the most of the sql queries we learned. An example to create a table 
+After logging in on the left side is the different databases and to create a database for example, select the option to create 
+a database by right clicking on and an option create will appear hover over it and create database will appear click it. Afterwards right click on the database you made and then click on "script", you can then use the most of the sql queries we learned. 
+
+An example to create a table 
 
 ```
 create table table_name(); 
