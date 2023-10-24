@@ -12,8 +12,9 @@ simply follow the installation instructions there isnt much just continue/accept
 ```
 wsl --update
 ```
+Now run DOCKER DESKTOP APP ON YOUR PC
 
-PASTE THE FOLLOWING in a file called docker-compose.yml i recommend putting it in the parent directory of where you are storing the git stuff 
+PASTE THE FOLLOWING in a file called docker-compose.yml I recommend putting it in the parent directory of where you are storing the git stuff 
 
 ```
 version: "3.8"
@@ -118,6 +119,8 @@ To drop the table
 ```
 drop table_name
 ```
+
+Now to be able to run the pgadmin, and postgres you need to docker desktop needs to be running so you need to boot it up again once you shutdown your pc. 
 
 
 
