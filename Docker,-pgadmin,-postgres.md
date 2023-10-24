@@ -97,6 +97,26 @@ run the following command then proceed to login to the pgadmin in http://localho
 docker-compose up -d
 ```
 
+INTERACTING WITH PGADMIN and the postgres
+After logging in on the left side is the different databases and to create and select the option to create 
+a database. Afterwards there select the database and you can then use the most of the sql queries we learned. An example to create a table 
+
+```
+create table table_name(); 
+```   
+
+To show the table 
+
+```
+select * from table_name
+```
+
+To drop the table 
+
+```
+drop table_name
+```
+
 
 
 
