@@ -32,16 +32,20 @@ Nvm, or Node version manager, is used to manage node versions, and is probably t
 Instructions found here: https://medium.com/@iam_vinojan/how-to-install-node-js-and-npm-using-node-version-manager-nvm-143165b16ce1
 
 Do the following:
-1. Run the following in your repo
+1. Check if there is a file named ".bashrc" at your home directory `cd` & `ls`. If not, run the below
+```bash
+touch ~/.bashrc
+```
+2. Run the following
 ```bash
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
 ```
-2. Wait for it to finish, close and reopen your terminal
-3. Run the following to install the latest lts version of node and npm
+3. Wait for it to finish, close and reopen your terminal
+4. Run the following to install the latest lts version of node and npm
 ```bash
 nvm install --lts
 ```
-4. Verify your node and npm versions with
+5. Verify your node and npm versions with
 ```bash
 node -v
 ```
