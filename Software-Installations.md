@@ -25,3 +25,26 @@ VSCode is awesome, and will be what we will be using to do all our development.
 - Use Git Bash for all terminal usage.
 
 ---
+
+## NVM & Node
+Nvm, or Node version manager, is used to manage node versions, and is probably the best way to use node and npm in windows.
+
+Instructions found here: https://medium.com/@iam_vinojan/how-to-install-node-js-and-npm-using-node-version-manager-nvm-143165b16ce1
+
+Do the following:
+1. Run the following in your repo
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
+```
+2. Wait for it to finish, close and reopen your terminal
+3. Run the following to install the latest lts version of node and npm
+```bash
+nvm install --lts
+```
+4. Verify your node and npm versions with
+```bash
+node -v
+```
+```bash
+npm -v
+```
