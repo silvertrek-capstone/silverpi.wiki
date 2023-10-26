@@ -44,6 +44,9 @@ ID is the number found in the url when the trello card is open
 * Code changes should be pushed to a branch, and then a pull request made to main.
 * PRs name should match the branch name
 * PR should link to the trello card
+* Branches need to be approved by another team member before being merged in
+* **Important**: Do not merge other peoples code, if asked to approve, just review the code changes and leave the merging to the developers discretion
+
 
 ### Code Reviews
 When a large scale change is made, it should be reviewed at more depth then just an approval. The following should occur:
