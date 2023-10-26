@@ -87,6 +87,7 @@ After pushing your code up, go to Github
 - Click "Create pull request:
 
 Pull request should be approved by a team member before being merged.
+
 **Team Members**: Do not merge other peoples code, only review the changes and leave merging to the developers discretion
 
 Code should be reviewed, don't just blindly approve and merge.
